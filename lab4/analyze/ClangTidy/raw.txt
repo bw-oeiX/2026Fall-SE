@@ -1,0 +1,259 @@
+[1/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\db.cpp.
+112 warnings generated.
+[2/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp.
+226 warnings generated.
+[3/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp.
+394 warnings generated.
+[4/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp.
+506 warnings generated.
+[5/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp.
+677 warnings generated.
+[6/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp.
+796 warnings generated.
+[7/7] Processing file D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\main.cpp.
+1166 warnings generated.
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:65:23: warning: 2 adjacent parameters of 'password_matches' of similar type ('const std::string &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   65 | bool password_matches(const std::string& password, const std::string& saved) {
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:65:42: note: the first parameter in the range is 'password'
+   65 | bool password_matches(const std::string& password, const std::string& saved) {
+      |                                          ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:65:71: note: the last parameter in the range is 'saved'
+   65 | bool password_matches(const std::string& password, const std::string& saved) {
+      |                                                                       ^~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:87:30: warning: 2 adjacent parameters of 'validate_account_fields' of similar type ('const std::string &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   87 |                              const std::string& phone,
+      |                              ^~~~~~~~~~~~~~~~~~~~~~~~~
+   88 |                              const std::string& password) {
+      |                              ~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:87:49: note: the first parameter in the range is 'phone'
+   87 |                              const std::string& phone,
+      |                                                 ^~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:88:49: note: the last parameter in the range is 'password'
+   88 |                              const std::string& password) {
+      |                                                 ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:223:17: warning: 2 adjacent parameters of 'login' of similar type ('const std::string &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  223 |                 const std::string& phone, const std::string& password) {
+      |                 ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:223:36: note: the first parameter in the range is 'phone'
+  223 |                 const std::string& phone, const std::string& password) {
+      |                                    ^~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:223:62: note: the last parameter in the range is 'password'
+  223 |                 const std::string& phone, const std::string& password) {
+      |                                                              ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:234:40: warning: 2 adjacent parameters of 'change_password' of similar type ('const std::string &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  234 | void App::change_password(Id actor_id, const std::string& old_password,
+      |                                        ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  235 |                           const std::string& new_password) {
+      |                           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:234:59: note: the first parameter in the range is 'old_password'
+  234 | void App::change_password(Id actor_id, const std::string& old_password,
+      |                                                           ^~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\account.cpp:235:46: note: the last parameter in the range is 'new_password'
+  235 |                           const std::string& new_password) {
+      |                                              ^~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:50:22: warning: 2 adjacent parameters of 'booking' of similar type ('Id') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   50 | Booking App::booking(Id registration_id, Id viewer_id) {
+      |                      ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:50:25: note: the first parameter in the range is 'registration_id'
+   50 | Booking App::booking(Id registration_id, Id viewer_id) {
+      |                         ^~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:50:45: note: the last parameter in the range is 'viewer_id'
+   50 | Booking App::booking(Id registration_id, Id viewer_id) {
+      |                                             ^~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:125:26: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+  125 |         .bind(3, now() + 15 * 60).bind(4, now()).bind(5, now()).execute();
+      |                          ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:125:26: note: make conversion explicit to silence this warning
+    6 |         .bind(3, now() + 15 * 60).bind(4, now()).bind(5, now()).execute();
+      |                          ^~~~~~~
+      |                          static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:125:26: note: perform multiplication in a wider type
+  125 |         .bind(3, now() + 15 * 60).bind(4, now()).bind(5, now()).execute();
+      |                          ^~
+      |                          static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:194:18: warning: 2 adjacent parameters of 'pay' of similar type ('Id') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  194 | Booking App::pay(Id participant_id, Id registration_id,
+      |                  ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:194:21: note: the first parameter in the range is 'participant_id'
+  194 | Booking App::pay(Id participant_id, Id registration_id,
+      |                     ^~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:194:40: note: the last parameter in the range is 'registration_id'
+  194 | Booking App::pay(Id participant_id, Id registration_id,
+      |                                        ^~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:205:16: warning: constness of 'current' prevents automatic move [performance-no-automatic-move]
+  205 |         return current;
+      |                ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:239:63: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+  239 |         now() >= target.sale_end || target.start_at - now() < 12 * 3600 ||
+      |                                                               ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:239:63: note: make conversion explicit to silence this warning
+  239 |         now() >= target.sale_end || target.start_at - now() < 12 * 3600 ||
+      |                                                               ^~~~~~~~~
+      |                                                               static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:239:63: note: perform multiplication in a wider type
+  239 |         now() >= target.sale_end || target.start_at - now() < 12 * 3600 ||
+      |                                                               ^~
+      |                                                               static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:269:26: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+  269 |         .bind(3, now() + 15 * 60).bind(4, now()).bind(5, now()).execute();
+      |                          ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:269:26: note: make conversion explicit to silence this warning
+  269 |         .bind(3, now() + 15 * 60).bind(4, now()).bind(5, now()).execute();
+      |                          ^~~~~~~
+      |                          static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:269:26: note: perform multiplication in a wider type
+  269 |         .bind(3, now() + 15 * 60).bind(4, now()).bind(5, now()).execute();
+      |                          ^~
+      |                          static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:334:20: warning: 2 adjacent parameters of 'check_in' of similar type ('const std::string &') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  334 |                    const std::string& ticket_code,
+      |                    ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+  335 |                    const std::string& request_id) {
+      |                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:334:39: note: the first parameter in the range is 'ticket_code'
+  334 |                    const std::string& ticket_code,
+      |                                       ^~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\booking.cpp:335:39: note: the last parameter in the range is 'request_id'
+  335 |                    const std::string& request_id) {
+      |                                       ^~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\db.cpp:63:67: warning: integer to pointer cast pessimizes optimization opportunities [performance-no-int-to-ptr]
+   63 |     check(sqlite3_bind_text(statement_, index, value.c_str(), -1, SQLITE_TRANSIENT),
+      |                                                                   ^
+D:/GCC/mingw64/opt/include\sqlite3.h:5637:29: note: expanded from macro 'SQLITE_TRANSIENT'
+ 5637 | #define SQLITE_TRANSIENT   ((sqlite3_destructor_type)-1)
+      |                             ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\db.cpp:179:11: warning: empty catch statements hide issues; to handle exceptions appropriately, consider re-throwing, handling, or avoiding catch altogether [bugprone-empty-catch]
+  179 |         } catch (...) {
+      |           ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp:175:64: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+  175 |     if (current.start_at < now() || current.start_at > now() + 7 * 86400) {
+      |                                                                ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp:175:64: note: make conversion explicit to silence this warning
+    4 |     if (current.start_at < now() || current.start_at > now() + 7 * 86400) {
+      |                                                                ^~~~~~~~~
+      |                                                                static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp:175:64: note: perform multiplication in a wider type
+  175 |     if (current.start_at < now() || current.start_at > now() + 7 * 86400) {
+      |                                                                ^
+      |                                                                static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp:296:24: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+  296 |     if (value.end_at + 180 * 86400 <= now()) {
+      |                        ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp:296:24: note: make conversion explicit to silence this warning
+  296 |     if (value.end_at + 180 * 86400 <= now()) {
+      |                        ^~~~~~~~~~~
+      |                        static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\event.cpp:296:24: note: perform multiplication in a wider type
+  296 |     if (value.end_at + 180 * 86400 <= now()) {
+      |                        ^~~
+      |                        static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:29:51: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+   29 |     count.bind(1, participant_id).bind(2, now() - 30 * 86400);
+      |                                                   ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:29:51: note: make conversion explicit to silence this warning
+    3 |     count.bind(1, participant_id).bind(2, now() - 30 * 86400);
+      |                                                   ^~~~~~~~~~
+      |                                                   static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:29:51: note: perform multiplication in a wider type
+   29 |     count.bind(1, participant_id).bind(2, now() - 30 * 86400);
+      |                                                   ^~
+      |                                                   static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:85:23: warning: 2 adjacent parameters of 'statistics' of similar type ('Id') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+   85 | Stats App::statistics(Id viewer_id, Id event_id) {
+      |                       ^~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:85:26: note: the first parameter in the range is 'viewer_id'
+   85 | Stats App::statistics(Id viewer_id, Id event_id) {
+      |                          ^~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:85:40: note: the last parameter in the range is 'event_id'
+   85 | Stats App::statistics(Id viewer_id, Id event_id) {
+      |                                        ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:127:51: warning: 2 adjacent parameters of 'participant_list' of similar type ('Id') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  127 | std::vector<ParticipantRow> App::participant_list(Id viewer_id, Id event_id) {
+      |                                                   ^~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:127:54: note: the first parameter in the range is 'viewer_id'
+  127 | std::vector<ParticipantRow> App::participant_list(Id viewer_id, Id event_id) {
+      |                                                      ^~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:127:68: note: the last parameter in the range is 'event_id'
+  127 | std::vector<ParticipantRow> App::participant_list(Id viewer_id, Id event_id) {
+      |                                                                    ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:149:29: warning: 2 adjacent parameters of 'risk_counts' of similar type ('Id') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  149 | RiskCounts App::risk_counts(Id admin_id, Id target_id) {
+      |                             ^~~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:149:32: note: the first parameter in the range is 'admin_id'
+  149 | RiskCounts App::risk_counts(Id admin_id, Id target_id) {
+      |                                ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:149:45: note: the last parameter in the range is 'target_id'
+  149 | RiskCounts App::risk_counts(Id admin_id, Id target_id) {
+      |                                             ^~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:152:31: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+  152 |     const Time from = now() - 30 * 86400;
+      |                               ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:152:31: note: make conversion explicit to silence this warning
+  152 |     const Time from = now() - 30 * 86400;
+      |                               ^~~~~~~~~~
+      |                               static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:152:31: note: perform multiplication in a wider type
+  152 |     const Time from = now() - 30 * 86400;
+      |                               ^~
+      |                               static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:186:36: warning: 2 adjacent parameters of 'audit' of similar type ('Id') are easily swapped by mistake [bugprone-easily-swappable-parameters]
+  186 | std::vector<AuditEntry> App::audit(Id admin_id, Id event_id, int limit) {
+      |                                    ^~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:186:39: note: the first parameter in the range is 'admin_id'
+  186 | std::vector<AuditEntry> App::audit(Id admin_id, Id event_id, int limit) {
+      |                                       ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\governance.cpp:186:52: note: the last parameter in the range is 'event_id'
+  186 | std::vector<AuditEntry> App::audit(Id admin_id, Id event_id, int limit) {
+      |                                                    ^~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\main.cpp:397:5: warning: an exception may be thrown in function 'main' which should not throw exceptions [bugprone-exception-escape]
+  397 | int main(int argc, char** argv) {
+      |     ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\main.cpp:32:9: note: frame #0: unhandled exception of type 'BusinessError' may be thrown in function 'word' here
+   32 |         throw BusinessError("缺少参数：" + label);
+      |         ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\main.cpp:157:33: note: frame #1: function 'execute_line' calls function 'word' here
+  157 |     const std::string command = word(input, "命令");
+      |                                 ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\main.cpp:428:26: note: frame #2: function 'main' calls function 'execute_line' here
+  428 |                     if (!ticket::execute_line(app, session, line)) break;
+      |                          ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:20:9: warning: 'sscanf' used to convert a string to an integer value, but function will not report conversion errors; consider using 'strtol' instead [bugprone-unchecked-string-to-number-conversion]
+   20 |     if (std::sscanf(value.c_str(), "%d-%d-%dT%d:%d",
+      |         ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:20:14: warning: 'sscanf' is deprecated: This function or variable may be unsafe. Consider using sscanf_s instead. To disable deprecation, use _CRT_SECURE_NO_WARNINGS. See online help for details. [clang-diagnostic-deprecated-declarations]
+   20 |     if (std::sscanf(value.c_str(), "%d-%d-%dT%d:%d",
+      |              ^
+D:\Windows Kits\10\Include\10.0.26100.0\ucrt\stdio.h:2239:20: note: 'sscanf' has been explicitly marked deprecated here
+ 2239 |     _Check_return_ _CRT_INSECURE_DEPRECATE(sscanf_s)
+      |                    ^
+D:\tools\VS\VC\Tools\MSVC\14.44.35207\include\vcruntime.h:368:55: note: expanded from macro '_CRT_INSECURE_DEPRECATE'
+  368 |         #define _CRT_INSECURE_DEPRECATE(_Replacement) _CRT_DEPRECATE_TEXT(    \
+      |                                                       ^
+D:\tools\VS\VC\Tools\MSVC\14.44.35207\include\vcruntime.h:358:47: note: expanded from macro '_CRT_DEPRECATE_TEXT'
+  358 | #define _CRT_DEPRECATE_TEXT(_Text) __declspec(deprecated(_Text))
+      |                                               ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:42:18: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+   42 |     return utc - 8 * 3600;
+      |                  ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:42:18: note: make conversion explicit to silence this warning
+    4 |     return utc - 8 * 3600;
+      |                  ^~~~~~~~
+      |                  static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:42:18: note: perform multiplication in a wider type
+   42 |     return utc - 8 * 3600;
+      |                  ^
+      |                  static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:46:42: warning: performing an implicit widening conversion to type 'Time' (aka 'long long') of a multiplication performed in type 'int' [bugprone-implicit-widening-of-multiplication-result]
+   46 |     const std::time_t adjusted = value + 8 * 3600;
+      |                                          ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:46:42: note: make conversion explicit to silence this warning
+   46 |     const std::time_t adjusted = value + 8 * 3600;
+      |                                          ^~~~~~~~
+      |                                          static_cast<Time>( )
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\util.cpp:46:42: note: perform multiplication in a wider type
+   46 |     const std::time_t adjusted = value + 8 * 3600;
+      |                                          ^
+      |                                          static_cast<Time>( )
+Suppressed 1140 warnings (1140 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.

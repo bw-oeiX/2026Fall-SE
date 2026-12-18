@@ -1,0 +1,9 @@
+Build completed: D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\build
+应该拒绝但未拒绝: 非法时间应被拒绝: 2023-02-29T10:00
+Automated tests failed.
+At D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\test\baseline\build.ps1:46 char:36
++         if ($LASTEXITCODE -ne 0) { throw 'Automated tests failed.' }
++                                    ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : OperationStopped: (Automated tests failed.:String) [], RuntimeException
+    + FullyQualifiedErrorId : Automated tests failed.
+ 

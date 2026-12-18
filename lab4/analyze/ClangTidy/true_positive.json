@@ -1,0 +1,9 @@
+{
+  "tool": "Clang-Tidy 22.1.3",
+  "scope": "isolated seeded_defects.cpp",
+  "findings": [
+    {"id": "CT-TP-01", "CWE": "CWE-401", "name": "memory leak", "File": "analyze/seeded_defects.cpp", "Line": 7, "check": "clang-analyzer-unix.Malloc", "evidence": "early return skips free; analyzer reports a potential leak"},
+    {"id": "CT-TP-02", "CWE": "CWE-415", "name": "double free", "File": "analyze/seeded_defects.cpp", "Line": 16, "check": "clang-analyzer-unix.Malloc", "evidence": "same pointer is freed twice"},
+    {"id": "CT-TP-03", "CWE": "CWE-476", "name": "null pointer dereference", "File": "analyze/seeded_defects.cpp", "Line": 21, "check": "clang-analyzer-core.NullDereference", "evidence": "null branch dereferences data"}
+  ]
+}

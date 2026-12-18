@@ -1,0 +1,26 @@
+name: C++ Ticket System CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v4
+      - name: Install C++ dependencies
+        run: sudo apt-get update && sudo apt-get install -y g++ libsqlite3-dev libssl-dev
+      - name: Build unit and integration tests
+        run: |
+          cd lab4/project
+          g++ -std=c++17 -O2 -Wall -Wextra -Wpedantic \
+            db.cpp util.cpp account.cpp event.cpp booking.cpp governance.cpp tests.cpp \
+            -lsqlite3 -lcrypto -pthread -o ticket_tests
+      - name: Run all unit and integration tests
+        run: |
+          cd lab4/project
+          ./ticket_tests

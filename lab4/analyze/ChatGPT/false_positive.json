@@ -1,0 +1,6 @@
+{
+  "tool":"OpenAI Codex (GPT-6)",
+  "findings":[
+    {"id":"AI-FP-01","name":"suspected SQL injection via category filter","File":"project/event.cpp","Line":324,"reason":"category is parsed as an integer and converted with std::to_string; arbitrary SQL text cannot enter this fragment"}
+  ]
+}

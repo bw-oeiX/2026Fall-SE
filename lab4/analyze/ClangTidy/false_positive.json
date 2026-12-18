@@ -1,0 +1,8 @@
+{
+  "tool": "Clang-Tidy 22.1.3",
+  "definition": "diagnostics that do not establish an actual defect in this project",
+  "findings": [
+    {"id": "CT-FP-01", "name": "empty catch", "File": "project/db.cpp", "Line": 179, "check": "bugprone-empty-catch", "reason": "Transaction destructor is noexcept by design; rollback failure cannot safely replace an active exception"},
+    {"id": "CT-FP-02", "name": "widening of constant multiplication", "File": "project/booking.cpp", "Line": 125, "check": "bugprone-implicit-widening-of-multiplication-result", "reason": "15*60 equals 900 and cannot overflow int; the warning does not prove a defect at this site"}
+  ]
+}

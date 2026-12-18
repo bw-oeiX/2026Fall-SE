@@ -1,0 +1,8 @@
+{
+  "tool": "OpenAI Codex (GPT-6)",
+  "findings": [
+    {"id":"AI-TP-01","CWE":"CWE-20","name":"invalid calendar date and trailing junk accepted","File":"project/util.cpp","Line":20,"evidence":"baseline accepted 2023-02-29T10:00 and sscanf ignores trailing bytes; repaired regressions reject both"},
+    {"id":"AI-TP-02","CWE":"CWE-190","name":"unvalidated sort and overflowing pagination offset","File":"project/event.cpp","Line":338,"evidence":"unknown sort silently selected time order; large positive page times page size exceeded int range"},
+    {"id":"AI-TP-03","CWE":"CWE-1236","name":"CSV formula injection","File":"project/util.cpp","Line":64,"evidence":"original csv_escape quoted =1+1 without neutralizing spreadsheet formula interpretation"}
+  ]
+}

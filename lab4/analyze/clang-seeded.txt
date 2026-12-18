@@ -1,0 +1,54 @@
+67 warnings generated.
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:7:30: warning: Potential leak of memory pointed to by 'data' [clang-analyzer-unix.Malloc]
+    7 |     if (early_return) return 1;  // Intentional leak.
+      |                              ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:5:35: note: Memory is allocated
+    5 |     int* data = static_cast<int*>(std::malloc(sizeof(int)));
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:6:9: note: Assuming 'data' is non-null
+    6 |     if (!data) return -1;
+      |         ^~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:6:5: note: Taking false branch
+    6 |     if (!data) return -1;
+      |     ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:7:9: note: Assuming 'early_return' is true
+    7 |     if (early_return) return 1;  // Intentional leak.
+      |         ^~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:7:5: note: Taking true branch
+Suppressed 64 warnings (64 in non-user code).
+Use -header-filter=.* or leave it as default to display errors from all non-system headers. Use -system-headers to display errors from system headers as well.
+    7 |     if (early_return) return 1;  // Intentional leak.
+      |     ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:7:30: note: Potential leak of memory pointed to by 'data'
+    7 |     if (early_return) return 1;  // Intentional leak.
+      |                              ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:16:5: warning: Attempt to release already released memory [clang-analyzer-unix.Malloc]
+   16 |     std::free(data);  // Intentional double free.
+      |     ^~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:13:35: note: Memory is allocated
+   13 |     int* data = static_cast<int*>(std::malloc(sizeof(int)));
+      |                                   ^~~~~~~~~~~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:14:9: note: Assuming 'data' is non-null
+   14 |     if (!data) return -1;
+      |         ^~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:14:5: note: Taking false branch
+   14 |     if (!data) return -1;
+      |     ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:15:5: note: Memory is released
+   15 |     std::free(data);
+      |     ^~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:16:5: note: Attempt to release already released memory
+   16 |     std::free(data);  // Intentional double free.
+      |     ^~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:21:33: warning: Dereference of null pointer (loaded from variable 'data') [clang-analyzer-core.NullDereference]
+   21 |     if (data == nullptr) return *data;  // Intentional null dereference.
+      |                                 ^~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:21:9: note: Assuming pointer value is null
+   21 |     if (data == nullptr) return *data;  // Intentional null dereference.
+      |         ^~~~~~~~~~~~~~~
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:21:5: note: Taking true branch
+   21 |     if (data == nullptr) return *data;  // Intentional null dereference.
+      |     ^
+D:\Codex\2026-10-09\ai-ai-a-b-b-c-2\lab4_work\analyze\.\seeded_defects.cpp:21:33: note: Dereference of null pointer (loaded from variable 'data')
+   21 |     if (data == nullptr) return *data;  // Intentional null dereference.
+      |                                 ^~~~~

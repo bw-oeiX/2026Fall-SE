@@ -5,3 +5,8 @@
 /lab3/build/
 /lab3/report.md
 /lab3/7e06379b2b630aa2f0cc0b299923a52d.png
+
+/lab4/build/
+/lab4/**/*.exe
+/lab4/**/*.db*
+/lab4/**/*.o
